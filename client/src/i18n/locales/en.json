@@ -1,0 +1,468 @@
+{
+  "common": {
+    "appName": "Buildings Service",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "actions": "Actions",
+    "status": "Status",
+    "date": "Date",
+    "noData": "No data to display",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "details": "Details",
+    "submit": "Submit",
+    "reset": "Reset",
+    "export": "Export",
+    "import": "Import",
+    "refresh": "Refresh",
+    "success": "Operation completed successfully",
+    "error": "An error occurred",
+    "required": "Required field",
+    "rowsPerPage": "Rows per page",
+    "of": "of",
+    "total": "Total",
+    "shekel": "₪"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "forgotPassword": "Forgot Password",
+    "loginTitle": "Sign In",
+    "loginSubtitle": "Enter your credentials",
+    "registerTitle": "Register",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "invalidCredentials": "Invalid email or password",
+    "welcomeBack": "Welcome back!",
+    "companyCode": "Company Code",
+    "companyCodeHelp": "The code you received from your management company",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "buildings": "Buildings",
+    "apartments": "Apartments",
+    "users": "Users",
+    "serviceRequests": "Service Requests",
+    "payments": "Payments",
+    "invoices": "Invoices",
+    "qrCodes": "QR Codes",
+    "approvals": "Approvals",
+    "rooms": "Rooms",
+    "roomBookings": "Room Bookings",
+    "committee": "Committee",
+    "messages": "Messages",
+    "voting": "Voting",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "profile": "Profile"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalBuildings": "Total Buildings",
+    "totalApartments": "Total Apartments",
+    "totalResidents": "Total Residents",
+    "openRequests": "Open Requests",
+    "pendingPayments": "Pending Payments",
+    "completedPayments": "Completed Payments",
+    "monthlyRevenue": "Monthly Revenue",
+    "recentActivity": "Recent Activity",
+    "upcomingApprovals": "Upcoming Approvals",
+    "quickActions": "Quick Actions"
+  },
+  "buildings": {
+    "title": "Building Management",
+    "addBuilding": "Add Building",
+    "editBuilding": "Edit Building",
+    "name": "Building Name",
+    "address": "Address",
+    "street": "Street",
+    "city": "City",
+    "zipCode": "Zip Code",
+    "floors": "Floors",
+    "totalApartments": "Total Apartments",
+    "monthlyFee": "Monthly Fee",
+    "commonAreas": "Common Areas",
+    "stats": "Statistics",
+    "residents": "Residents",
+    "occupancy": "Occupancy"
+  },
+  "apartments": {
+    "title": "Apartment Management",
+    "addApartment": "Add Apartment",
+    "editApartment": "Edit Apartment",
+    "number": "Apartment Number",
+    "floor": "Floor",
+    "rooms": "Rooms",
+    "size": "Size (sqm)",
+    "ownerName": "Owner Name",
+    "ownerPhone": "Owner Phone",
+    "ownerEmail": "Owner Email",
+    "hasParking": "Parking",
+    "hasStorage": "Storage",
+    "isOccupied": "Occupied",
+    "residents": "Residents"
+  },
+  "users": {
+    "title": "User Management",
+    "addUser": "Add User",
+    "editUser": "Edit User",
+    "role": "Role",
+    "building": "Building",
+    "apartment": "Apartment",
+    "isActive": "Active",
+    "roles": {
+      "resident": "Resident",
+      "committee": "Committee",
+      "maintenance_worker": "Maintenance Worker",
+      "management_company": "Management Company",
+      "super_admin": "Super Admin"
+    }
+  },
+  "serviceRequests": {
+    "title": "Service Requests",
+    "addRequest": "New Service Request",
+    "editRequest": "Edit Request",
+    "requestTitle": "Title",
+    "description": "Description",
+    "category": "Category",
+    "priority": "Priority",
+    "assignedTo": "Assigned To",
+    "requestedBy": "Requested By",
+    "resolution": "Resolution",
+    "statusHistory": "Status History",
+    "images": "Images",
+    "statuses": {
+      "new": "New",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "on_hold": "On Hold"
+    },
+    "priorities": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "categories": {
+      "plumbing": "Plumbing",
+      "electrical": "Electrical",
+      "elevator": "Elevator",
+      "cleaning": "Cleaning",
+      "security": "Security",
+      "gardening": "Gardening",
+      "general": "General",
+      "other": "Other"
+    }
+  },
+  "payments": {
+    "title": "Payments",
+    "addPayment": "Create Payment",
+    "amount": "Amount",
+    "dueDate": "Due Date",
+    "paidAt": "Paid At",
+    "period": "Period",
+    "type": "Payment Type",
+    "payNow": "Pay Now",
+    "summary": "Payment Summary",
+    "pendingAmount": "Pending Amount",
+    "completedAmount": "Completed Amount",
+    "statuses": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "completed": "Completed",
+      "failed": "Failed",
+      "refunded": "Refunded"
+    },
+    "types": {
+      "committee_fee": "Committee Fee",
+      "room_booking": "Room Booking",
+      "special": "Special",
+      "special_assessment": "Special Assessment",
+      "other": "Other"
+    }
+  },
+  "invoices": {
+    "title": "Invoices",
+    "generate": "Generate Invoice",
+    "send": "Send Invoice",
+    "invoiceNumber": "Invoice Number",
+    "period": "Period",
+    "totalAmount": "Total Amount",
+    "paidAmount": "Paid Amount",
+    "items": "Items",
+    "statuses": {
+      "draft": "Draft",
+      "sent": "Sent",
+      "partially_paid": "Partially Paid",
+      "paid": "Paid",
+      "overdue": "Overdue"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAsRead": "Mark as Read",
+    "markAllRead": "Mark All as Read",
+    "unread": "Unread",
+    "noNotifications": "No new notifications",
+    "loadMore": "Load More",
+    "timeAgo": {
+      "now": "Just now",
+      "minutes": "{{count}} minutes ago",
+      "hours": "{{count}} hours ago",
+      "days": "{{count}} days ago"
+    }
+  },
+  "qrCodes": {
+    "title": "QR Codes",
+    "subtitle": "Manage QR codes and scans",
+    "create": "Create QR Code",
+    "addQrCode": "Create QR Code",
+    "location": "Location",
+    "description": "Description",
+    "print": "Print",
+    "scanHistory": "Scan History",
+    "noQrCodes": "No QR codes to display",
+    "noScans": "No scans to display",
+    "tabs": {
+      "qrCodes": "QR Codes",
+      "scanHistory": "Scan History",
+      "attendance": "Attendance"
+    },
+    "table": {
+      "building": "Building",
+      "location": "Location",
+      "description": "Description",
+      "status": "Status",
+      "createdAt": "Created At"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "scans": {
+      "location": "Location",
+      "scannedBy": "Scanned By",
+      "date": "Date",
+      "type": "Type"
+    },
+    "scanType": {
+      "check_in": "Check In",
+      "check_out": "Check Out",
+      "inspection": "Inspection"
+    },
+    "attendance": {
+      "dateFrom": "From Date",
+      "dateTo": "To Date",
+      "filter": "Filter",
+      "noData": "No attendance data",
+      "worker": "Worker",
+      "totalScans": "Total Scans",
+      "checkIns": "Check Ins",
+      "checkOuts": "Check Outs",
+      "inspections": "Inspections"
+    },
+    "createDialog": {
+      "title": "Create New QR Code",
+      "building": "Building",
+      "location": "Location",
+      "description": "Description"
+    },
+    "printDialog": {
+      "title": "Print QR Code",
+      "code": "Code"
+    }
+  },
+  "approvals": {
+    "title": "Approvals & Inspections",
+    "subtitle": "Manage approvals and periodic inspections",
+    "addApproval": "Add Approval",
+    "allApprovals": "All Approvals",
+    "noApprovals": "No approvals to display",
+    "type": "Type",
+    "nextDueDate": "Next Due Date",
+    "complete": "Complete",
+    "markComplete": "Mark as Complete",
+    "upcoming": "Upcoming",
+    "documents": "Documents",
+    "daysRemaining": "days remaining",
+    "days": "days",
+    "frequency": {
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "semiAnnual": "Semi-Annual",
+      "annual": "Annual",
+      "oneTime": "One Time"
+    },
+    "status": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "overdue": "Overdue",
+      "active": "Active"
+    },
+    "table": {
+      "type": "Type",
+      "title": "Title",
+      "building": "Building",
+      "frequency": "Frequency",
+      "nextDueDate": "Next Due Date",
+      "lastCompleted": "Last Completed",
+      "status": "Status"
+    },
+    "createDialog": {
+      "title": "Add New Approval",
+      "building": "Building",
+      "type": "Type",
+      "typePlaceholder": "e.g., Elevator inspection, Electrical inspection",
+      "approvalTitle": "Title",
+      "frequency": "Frequency",
+      "nextDueDate": "Next Due Date"
+    },
+    "completeDialog": {
+      "title": "Complete Approval",
+      "completedDate": "Completion Date",
+      "notes": "Notes",
+      "notesPlaceholder": "Add notes about the completion..."
+    }
+  },
+  "rooms": {
+    "title": "Rooms & Facilities",
+    "subtitle": "Manage rooms and shared facilities",
+    "addRoom": "Add Room",
+    "editRoom": "Edit Room",
+    "noRooms": "No rooms to display",
+    "name": "Name",
+    "capacity": "Capacity",
+    "bookingFee": "Booking Fee",
+    "maxHours": "Max Hours",
+    "availableHours": "Available Hours",
+    "availableDays": "Available Days",
+    "free": "Free",
+    "book": "Book Room",
+    "form": {
+      "building": "Building",
+      "name": "Room Name",
+      "description": "Description",
+      "capacity": "Capacity",
+      "minCapacity": "Minimum capacity is 1",
+      "bookingFee": "Booking Fee",
+      "maxBookingHours": "Max Booking Hours",
+      "minHours": "Minimum hours is 1",
+      "availableHours": "Available Hours",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "availableDays": "Available Days"
+    },
+    "days": {
+      "sun": "Sunday",
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday"
+    }
+  },
+  "roomBookings": {
+    "title": "Room Bookings",
+    "subtitle": "Manage room and facility bookings",
+    "bookRoom": "Book Room",
+    "book": "Book",
+    "date": "Date",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "availability": "Availability",
+    "noBookings": "No bookings to display",
+    "approve": "Approve",
+    "reject": "Reject",
+    "cancel": "Cancel",
+    "statuses": {
+      "pending": "Pending Approval",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "status": {
+      "pending": "Pending Approval",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "table": {
+      "room": "Room",
+      "title": "Title",
+      "bookedBy": "Booked By",
+      "date": "Date",
+      "time": "Time",
+      "status": "Status"
+    },
+    "approveDialog": {
+      "title": "Approve Booking",
+      "message": "Are you sure you want to approve the booking \"{{title}}\"?"
+    },
+    "cancelDialog": {
+      "title": "Cancel Booking",
+      "message": "Are you sure you want to cancel the booking \"{{title}}\"?"
+    },
+    "createDialog": {
+      "title": "New Room Booking",
+      "room": "Room",
+      "bookingTitle": "Title",
+      "date": "Date",
+      "startTime": "Start Time",
+      "endTime": "End Time"
+    }
+  },
+  "committee": {
+    "title": "Committee",
+    "messages": "Messages",
+    "addMessage": "New Message",
+    "body": "Content",
+    "category": "Category",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "pinned": "Pinned"
+  },
+  "voting": {
+    "title": "Voting",
+    "createVote": "Create Vote",
+    "options": "Options",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "results": "Results",
+    "vote": "Vote",
+    "voted": "Voted",
+    "statuses": {
+      "draft": "Draft",
+      "active": "Active",
+      "closed": "Closed"
+    }
+  },
+  "profile": {
+    "editDetails": "Edit Personal Details",
+    "emailReadOnly": "Email address cannot be changed",
+    "roleReadOnly": "Role cannot be changed"
+  }
+}

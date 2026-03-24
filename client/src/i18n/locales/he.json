@@ -1,0 +1,468 @@
+{
+  "common": {
+    "appName": "ניהול בניינים",
+    "loading": "טוען...",
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "create": "צור",
+    "add": "הוסף",
+    "search": "חיפוש",
+    "filter": "סנן",
+    "actions": "פעולות",
+    "status": "סטטוס",
+    "date": "תאריך",
+    "noData": "אין נתונים להצגה",
+    "confirm": "אישור",
+    "back": "חזרה",
+    "next": "הבא",
+    "previous": "הקודם",
+    "close": "סגור",
+    "yes": "כן",
+    "no": "לא",
+    "all": "הכל",
+    "details": "פרטים",
+    "submit": "שלח",
+    "reset": "איפוס",
+    "export": "ייצוא",
+    "import": "ייבוא",
+    "refresh": "רענון",
+    "success": "הפעולה בוצעה בהצלחה",
+    "error": "אירעה שגיאה",
+    "required": "שדה חובה",
+    "rowsPerPage": "שורות בעמוד",
+    "of": "מתוך",
+    "total": "סה\"כ",
+    "shekel": "₪"
+  },
+  "auth": {
+    "login": "התחברות",
+    "logout": "התנתקות",
+    "register": "הרשמה",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "confirmPassword": "אימות סיסמה",
+    "firstName": "שם פרטי",
+    "lastName": "שם משפחה",
+    "phone": "טלפון",
+    "forgotPassword": "שכחתי סיסמה",
+    "loginTitle": "כניסה למערכת",
+    "loginSubtitle": "הזן את פרטי ההתחברות שלך",
+    "registerTitle": "הרשמה למערכת",
+    "noAccount": "אין לך חשבון?",
+    "hasAccount": "יש לך חשבון?",
+    "invalidCredentials": "אימייל או סיסמה שגויים",
+    "welcomeBack": "ברוך הבא!",
+    "companyCode": "קוד חברה",
+    "companyCodeHelp": "קוד החברה שקיבלת מחברת הניהול",
+    "passwordMinLength": "סיסמה חייבת להכיל לפחות 6 תווים",
+    "passwordMismatch": "הסיסמאות לא תואמות"
+  },
+  "nav": {
+    "dashboard": "לוח בקרה",
+    "buildings": "בניינים",
+    "apartments": "דירות",
+    "users": "משתמשים",
+    "serviceRequests": "קריאות שירות",
+    "payments": "תשלומים",
+    "invoices": "חשבוניות",
+    "qrCodes": "קודי QR",
+    "approvals": "אישורים",
+    "rooms": "חדרים",
+    "roomBookings": "הזמנות חדרים",
+    "committee": "ועד בית",
+    "messages": "הודעות",
+    "voting": "הצבעות",
+    "notifications": "התראות",
+    "settings": "הגדרות",
+    "profile": "פרופיל"
+  },
+  "dashboard": {
+    "title": "לוח בקרה",
+    "totalBuildings": "סה\"כ בניינים",
+    "totalApartments": "סה\"כ דירות",
+    "totalResidents": "סה\"כ דיירים",
+    "openRequests": "קריאות פתוחות",
+    "pendingPayments": "תשלומים ממתינים",
+    "completedPayments": "תשלומים שבוצעו",
+    "monthlyRevenue": "הכנסה חודשית",
+    "recentActivity": "פעילות אחרונה",
+    "upcomingApprovals": "אישורים קרובים",
+    "quickActions": "פעולות מהירות"
+  },
+  "buildings": {
+    "title": "ניהול בניינים",
+    "addBuilding": "הוסף בניין",
+    "editBuilding": "ערוך בניין",
+    "name": "שם הבניין",
+    "address": "כתובת",
+    "street": "רחוב",
+    "city": "עיר",
+    "zipCode": "מיקוד",
+    "floors": "קומות",
+    "totalApartments": "סה\"כ דירות",
+    "monthlyFee": "דמי ועד חודשיים",
+    "commonAreas": "שטחים משותפים",
+    "stats": "סטטיסטיקות",
+    "residents": "דיירים",
+    "occupancy": "תפוסה"
+  },
+  "apartments": {
+    "title": "ניהול דירות",
+    "addApartment": "הוסף דירה",
+    "editApartment": "ערוך דירה",
+    "number": "מספר דירה",
+    "floor": "קומה",
+    "rooms": "חדרים",
+    "size": "גודל (מ\"ר)",
+    "ownerName": "שם הבעלים",
+    "ownerPhone": "טלפון בעלים",
+    "ownerEmail": "אימייל בעלים",
+    "hasParking": "חניה",
+    "hasStorage": "מחסן",
+    "isOccupied": "מאוכלסת",
+    "residents": "דיירים"
+  },
+  "users": {
+    "title": "ניהול משתמשים",
+    "addUser": "הוסף משתמש",
+    "editUser": "ערוך משתמש",
+    "role": "תפקיד",
+    "building": "בניין",
+    "apartment": "דירה",
+    "isActive": "פעיל",
+    "roles": {
+      "resident": "דייר",
+      "committee": "ועד בית",
+      "maintenance_worker": "עובד תחזוקה",
+      "management_company": "חברת ניהול",
+      "super_admin": "מנהל על"
+    }
+  },
+  "serviceRequests": {
+    "title": "קריאות שירות",
+    "addRequest": "קריאת שירות חדשה",
+    "editRequest": "עריכת קריאה",
+    "requestTitle": "כותרת",
+    "description": "תיאור",
+    "category": "קטגוריה",
+    "priority": "דחיפות",
+    "assignedTo": "מוקצה ל",
+    "requestedBy": "נפתחה ע\"י",
+    "resolution": "פתרון",
+    "statusHistory": "היסטוריית סטטוס",
+    "images": "תמונות",
+    "statuses": {
+      "new": "חדש",
+      "in_progress": "בטיפול",
+      "completed": "הושלם",
+      "rejected": "נדחה",
+      "on_hold": "בהמתנה"
+    },
+    "priorities": {
+      "low": "נמוכה",
+      "medium": "בינונית",
+      "high": "גבוהה",
+      "urgent": "דחופה"
+    },
+    "categories": {
+      "plumbing": "אינסטלציה",
+      "electrical": "חשמל",
+      "elevator": "מעלית",
+      "cleaning": "ניקיון",
+      "security": "אבטחה",
+      "gardening": "גינון",
+      "general": "כללי",
+      "other": "אחר"
+    }
+  },
+  "payments": {
+    "title": "תשלומים",
+    "addPayment": "צור תשלום",
+    "amount": "סכום",
+    "dueDate": "תאריך יעד",
+    "paidAt": "שולם בתאריך",
+    "period": "תקופה",
+    "type": "סוג תשלום",
+    "payNow": "שלם עכשיו",
+    "summary": "סיכום תשלומים",
+    "pendingAmount": "סכום ממתין",
+    "completedAmount": "סכום ששולם",
+    "statuses": {
+      "pending": "ממתין",
+      "processing": "בתהליך",
+      "completed": "שולם",
+      "failed": "נכשל",
+      "refunded": "הוחזר"
+    },
+    "types": {
+      "committee_fee": "דמי ועד",
+      "room_booking": "הזמנת חדר",
+      "special": "מיוחד",
+      "special_assessment": "היטל מיוחד",
+      "other": "אחר"
+    }
+  },
+  "invoices": {
+    "title": "חשבוניות",
+    "generate": "הפק חשבונית",
+    "send": "שלח חשבונית",
+    "invoiceNumber": "מספר חשבונית",
+    "period": "תקופה",
+    "totalAmount": "סכום כולל",
+    "paidAmount": "סכום ששולם",
+    "items": "פריטים",
+    "statuses": {
+      "draft": "טיוטה",
+      "sent": "נשלח",
+      "partially_paid": "שולם חלקית",
+      "paid": "שולם",
+      "overdue": "באיחור"
+    }
+  },
+  "notifications": {
+    "title": "התראות",
+    "markAsRead": "סמן כנקרא",
+    "markAllRead": "סמן הכל כנקרא",
+    "unread": "לא נקראו",
+    "noNotifications": "אין התראות חדשות",
+    "loadMore": "טען עוד",
+    "timeAgo": {
+      "now": "עכשיו",
+      "minutes": "לפני {{count}} דקות",
+      "hours": "לפני {{count}} שעות",
+      "days": "לפני {{count}} ימים"
+    }
+  },
+  "qrCodes": {
+    "title": "קודי QR",
+    "subtitle": "ניהול קודי QR וסריקות",
+    "create": "צור קוד QR",
+    "addQrCode": "צור קוד QR",
+    "location": "מיקום",
+    "description": "תיאור",
+    "print": "הדפס",
+    "scanHistory": "היסטוריית סריקות",
+    "noQrCodes": "אין קודי QR להצגה",
+    "noScans": "אין סריקות להצגה",
+    "tabs": {
+      "qrCodes": "קודי QR",
+      "scanHistory": "היסטוריית סריקות",
+      "attendance": "נוכחות"
+    },
+    "table": {
+      "building": "בניין",
+      "location": "מיקום",
+      "description": "תיאור",
+      "status": "סטטוס",
+      "createdAt": "תאריך יצירה"
+    },
+    "status": {
+      "active": "פעיל",
+      "inactive": "לא פעיל"
+    },
+    "scans": {
+      "location": "מיקום",
+      "scannedBy": "נסרק ע\"י",
+      "date": "תאריך",
+      "type": "סוג"
+    },
+    "scanType": {
+      "check_in": "כניסה",
+      "check_out": "יציאה",
+      "inspection": "ביקורת"
+    },
+    "attendance": {
+      "dateFrom": "מתאריך",
+      "dateTo": "עד תאריך",
+      "filter": "סנן",
+      "noData": "אין נתוני נוכחות",
+      "worker": "עובד",
+      "totalScans": "סה\"כ סריקות",
+      "checkIns": "כניסות",
+      "checkOuts": "יציאות",
+      "inspections": "ביקורות"
+    },
+    "createDialog": {
+      "title": "צור קוד QR חדש",
+      "building": "בניין",
+      "location": "מיקום",
+      "description": "תיאור"
+    },
+    "printDialog": {
+      "title": "הדפסת קוד QR",
+      "code": "קוד"
+    }
+  },
+  "approvals": {
+    "title": "אישורים ובדיקות",
+    "subtitle": "ניהול אישורים ובדיקות תקופתיות",
+    "addApproval": "הוסף אישור",
+    "allApprovals": "כל האישורים",
+    "noApprovals": "אין אישורים להצגה",
+    "type": "סוג",
+    "nextDueDate": "תאריך הבא",
+    "complete": "השלם",
+    "markComplete": "סמן כהושלם",
+    "upcoming": "קרובים",
+    "documents": "מסמכים",
+    "daysRemaining": "ימים נותרו",
+    "days": "ימים",
+    "frequency": {
+      "monthly": "חודשי",
+      "quarterly": "רבעוני",
+      "semiAnnual": "חצי שנתי",
+      "annual": "שנתי",
+      "oneTime": "חד פעמי"
+    },
+    "status": {
+      "pending": "ממתין",
+      "completed": "הושלם",
+      "overdue": "באיחור",
+      "active": "פעיל"
+    },
+    "table": {
+      "type": "סוג",
+      "title": "כותרת",
+      "building": "בניין",
+      "frequency": "תדירות",
+      "nextDueDate": "תאריך הבא",
+      "lastCompleted": "הושלם לאחרונה",
+      "status": "סטטוס"
+    },
+    "createDialog": {
+      "title": "הוסף אישור חדש",
+      "building": "בניין",
+      "type": "סוג",
+      "typePlaceholder": "לדוגמה: בדיקת מעלית, בדיקת חשמל",
+      "approvalTitle": "כותרת",
+      "frequency": "תדירות",
+      "nextDueDate": "תאריך הבא"
+    },
+    "completeDialog": {
+      "title": "השלמת אישור",
+      "completedDate": "תאריך השלמה",
+      "notes": "הערות",
+      "notesPlaceholder": "הוסף הערות לגבי ההשלמה..."
+    }
+  },
+  "rooms": {
+    "title": "חדרים ומתקנים",
+    "subtitle": "ניהול חדרים ומתקנים משותפים",
+    "addRoom": "הוסף חדר",
+    "editRoom": "ערוך חדר",
+    "noRooms": "אין חדרים להצגה",
+    "name": "שם",
+    "capacity": "קיבולת",
+    "bookingFee": "מחיר הזמנה",
+    "maxHours": "שעות מקסימום",
+    "availableHours": "שעות פעילות",
+    "availableDays": "ימי פעילות",
+    "free": "חינם",
+    "book": "הזמן חדר",
+    "form": {
+      "building": "בניין",
+      "name": "שם החדר",
+      "description": "תיאור",
+      "capacity": "קיבולת",
+      "minCapacity": "קיבולת מינימלית 1",
+      "bookingFee": "מחיר הזמנה",
+      "maxBookingHours": "שעות הזמנה מקסימליות",
+      "minHours": "שעה מינימלית 1",
+      "availableHours": "שעות פעילות",
+      "startTime": "שעת התחלה",
+      "endTime": "שעת סיום",
+      "availableDays": "ימי פעילות"
+    },
+    "days": {
+      "sun": "ראשון",
+      "mon": "שני",
+      "tue": "שלישי",
+      "wed": "רביעי",
+      "thu": "חמישי",
+      "fri": "שישי",
+      "sat": "שבת"
+    }
+  },
+  "roomBookings": {
+    "title": "הזמנות חדרים",
+    "subtitle": "ניהול הזמנות חדרים ומתקנים",
+    "bookRoom": "הזמן חדר",
+    "book": "הזמן",
+    "date": "תאריך",
+    "startTime": "שעת התחלה",
+    "endTime": "שעת סיום",
+    "availability": "זמינות",
+    "noBookings": "אין הזמנות להצגה",
+    "approve": "אשר",
+    "reject": "דחה",
+    "cancel": "בטל",
+    "statuses": {
+      "pending": "ממתין לאישור",
+      "approved": "מאושר",
+      "rejected": "נדחה",
+      "cancelled": "בוטל"
+    },
+    "status": {
+      "pending": "ממתין לאישור",
+      "approved": "מאושר",
+      "rejected": "נדחה",
+      "cancelled": "בוטל"
+    },
+    "table": {
+      "room": "חדר",
+      "title": "כותרת",
+      "bookedBy": "הוזמן ע\"י",
+      "date": "תאריך",
+      "time": "שעה",
+      "status": "סטטוס"
+    },
+    "approveDialog": {
+      "title": "אישור הזמנה",
+      "message": "האם לאשר את ההזמנה \"{{title}}\"?"
+    },
+    "cancelDialog": {
+      "title": "ביטול הזמנה",
+      "message": "האם לבטל את ההזמנה \"{{title}}\"?"
+    },
+    "createDialog": {
+      "title": "הזמנת חדר חדשה",
+      "room": "חדר",
+      "bookingTitle": "כותרת",
+      "date": "תאריך",
+      "startTime": "שעת התחלה",
+      "endTime": "שעת סיום"
+    }
+  },
+  "committee": {
+    "title": "ועד בית",
+    "messages": "הודעות",
+    "addMessage": "הודעה חדשה",
+    "body": "תוכן",
+    "category": "קטגוריה",
+    "pin": "נעץ",
+    "unpin": "בטל נעיצה",
+    "pinned": "מוצמד"
+  },
+  "voting": {
+    "title": "הצבעות",
+    "createVote": "צור הצבעה",
+    "options": "אפשרויות",
+    "startDate": "תאריך התחלה",
+    "endDate": "תאריך סיום",
+    "results": "תוצאות",
+    "vote": "הצבע",
+    "voted": "הצבעת",
+    "statuses": {
+      "draft": "טיוטה",
+      "active": "פעיל",
+      "closed": "סגור"
+    }
+  },
+  "profile": {
+    "editDetails": "עריכת פרטים אישיים",
+    "emailReadOnly": "לא ניתן לשנות את כתובת האימייל",
+    "roleReadOnly": "לא ניתן לשנות את התפקיד"
+  }
+}
